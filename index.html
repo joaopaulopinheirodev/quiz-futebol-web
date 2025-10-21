@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz -  Futebol Geral</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="fundo">
+    <header>
+      <h1>Quiz - O quanto você conhece sobre futebol?</h1>
+      <h2>Você realmente é fã de futebol?</h2>
+      <p>Nesse quiz você irá responder um total de 15 perguntas relacionadas a futebol. Com base nas suas respostas, mostraremos o quanto você entende desse esporte!</p>
+    </header>
+  </div>
+
+  <main>
+    <!-- Tela inicial -->
+    <section id="inicio" class="tela">
+      <h3>Digite seu nome para começar</h3>
+      <input type="text" id="nomeUsuario" placeholder="Seu nome">
+      <button id="btnIniciar">Iniciar Quiz</button>
+    </section>
+
+    <!-- Tela do quiz -->
+    <section id="quiz" class="tela escondido">
+      <h3 id="tituloPergunta">Pergunta</h3>
+      <form id="formQuiz">
+        <label><input type="radio" name="q1" value="a"> <span>Opção 1</span></label><br>
+        <label><input type="radio" name="q1" value="b"> <span>Opção 2</span></label><br>
+        <label><input type="radio" name="q1" value="c"> <span>Opção 3</span></label><br>
+        <label><input type="radio" name="q1" value="d"> <span>Opção 4</span></label><br>
+        <button type="submit" id="btnResponder">Responder</button>
+      </form>
+    </section>
+
+    <!-- Tela de resultado -->
+    <section id="resultado" class="tela escondido">
+      <h3>Resultado Final</h3>
+      <p id="resumo"></p>
+      <canvas id="graficoDesempenho"></canvas>
+      <button id="btnReiniciar">Tentar Novamente</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 - João Paulo Pinheiro</p>
+  </footer>
+   
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>

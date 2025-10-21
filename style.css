@@ -1,0 +1,187 @@
+/* ---- CONFIGURAÇÕES GERAIS ---- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #1c542d, #0f2e17);
+  color: #f8f9fa;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* -- CABEÇALHO ---- */
+header {
+  text-align: center;
+  padding: 50px 20px 20px;
+}
+
+header h1 {
+  font-size: 2.2rem;
+  color: #ffffff;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+header h2 {
+  color: #b9e0c9;
+  font-weight: 400;
+  margin-bottom: 15px;
+}
+
+header p {
+  max-width: 700px;
+  margin: 0 auto;
+  color: #dfeee4;
+  font-size: 1rem;
+}
+
+/* ---- TELAS (CARDS) ---- */
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.tela {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.4);
+  padding: 40px 30px;
+  text-align: center;
+  width: 100%;
+  max-width: 480px;
+  transition: all 0.4s ease;
+  animation: fadeIn 0.6s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.escondido {
+  display: none;
+}
+
+/* ---- INPUT E BOTÕES ---- */
+input[type="text"] {
+  width: 80%;
+  padding: 12px;
+  margin: 15px 0 25px;
+  border-radius: 10px;
+  border: none;
+  font-size: 1rem;
+  outline: none;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  transition: 0.3s;
+}
+
+input[type="text"]::placeholder {
+  color: #c5c5c5;
+}
+
+input[type="text"]:focus {
+  background: rgba(255, 255, 255, 0.25);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+}
+
+button {
+  background: linear-gradient(90deg, #e6b800, #ffd700);
+  color: #1c1c1c;
+  font-weight: 600;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(255, 215, 0, 0.4);
+}
+
+/* ---- PERGUNTAS ---- */
+form {
+  text-align: left;
+  margin-top: 25px;
+}
+
+form label {
+  display: flex;
+  align-items: center;
+  background: rgba(255,255,255,0.12);
+  padding: 12px 15px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form label:hover {
+  background: rgba(255,255,255,0.25);
+}
+
+input[type="radio"] {
+  margin-right: 10px;
+  accent-color: #ffd700;
+}
+
+/* ---- RESULTADO ---- */
+#resultado h3 {
+  color: #ffd700;
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+}
+
+#resumo {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  color: #e9ecef;
+}
+
+canvas {
+  width: 100%;
+  max-width: 320px;
+  height: 320px;
+  margin: 0 auto 20px;
+}
+
+/* ---- RODAPÉ ---- */
+footer {
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9rem;
+  color: #e9ecef;
+  background: rgba(0, 0, 0, 0.25);
+  border-top: 1px solid rgba(255,255,255,0.15);
+}
+
+/* ---- RESPONSIVIDADE ---- */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 1.6rem;
+  }
+
+  .tela {
+    padding: 25px 20px;
+  }
+
+  button {
+    width: 100%;
+  }
+}
